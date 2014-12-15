@@ -1,71 +1,42 @@
-#### Version 7
-* Added new icon:
- * Karborundum
-* EnrichedSoil and ScoopedAir are moved to a LEGACY folder, and will be reset with KSP 0.25. This is if you use the LEGACY pack.
+#### 0.4.0 - 2014.12.16
+* Added Hydrates
+* Added Hydrogen
+* Added Machinery
+* Added SpareParts
+* Added StructuralParts
+* Added Uraninite
+* The three Machinery types are being collapsed into one type - Machinery.
+* The three repair resources are being collapsed into one resource - SpareParts.
+* The six manufactured goods are being collapsed into three goods - StructuralParts (new), ElectronicParts, MechanicalParts.
+* CommonRock, EnrichedRock, FrozenRock, and RockDust are moved to the LEGACY folder.
+* The six MEP-* resources are moved to the LEGACY folder.
 
-#### Version 6
-* Added new icons:
- * CommonRock
- * EnrichedRock
- * FrozenRock
- * MoltenRock
- * Rock
- * RockDust
+#### 0.3.0 - 2014.09.17
+* Added Karborundum
+* EnrichedSoil and ScoopedAir are moved to a LEGACY folder. This will prevent saves from breaking and new users can easily delete the LEGACY folder. This folder will be reset with KSP 0.25
 
-#### Version 5
-* Added new icon:
- * ScoopedAir
-* Changed icons:
- * BioMass
- * Compost
- * EnrichedSoil
- * Substrate
+#### 0.2.0 - 2014.08.06
+* Added CommonRock
+* Added EnrichedRock
+* Added FrozenRock
+* Added MoltenRock
+* Added Rock
+* Added RockDust
 
-#### Version 4
-* Changed icons:
- * Computers
- * Karbonite
- * MechanicalParts
- * PlasticParts
- * Polymers
+#### 0.1.2 - 2014.08.03
+* Added ScoopedAir
+* Changed BioMass
+* Changed Compost
+* Changed EnrichedSoil
+* Changed Substrate
 
+#### 0.1.1 - 2014.08.02
+* Added License
+* Changed Computers
+* Changed Karbonite
+* Changed MechanicalParts
+* Changed PlasticParts
+* Changed Polymers
 
-#### Version 3
-* Initial Release
-* Added new icons:
- * BioMass
- * Chemicals
- * Compost
- * Computers
- * ElectronicParts
- * EnrichedSoil
- * Karbonite
- * MechanicalParts
- * Minerals
- * ModularParts
- * PlasticParts
- * Polymers
- * PunchCards
- * Robotics
- * Substrate
-
-#### Version 2
-* Added new icons:
- * MEP-Computing
- * MEP-Environmental
- * MEP-Laboratory
- * MEP-Manufacturing
- * MEP-Mining
- * MEP-Refining
- * PatchKits
- * Recyclables
- * RepairKits
- * ReplacementParts
-
-#### Version 1
-* Added new icons:
- * AdvMachinery
- * BasicMachinery
- * ExoticMinerals
- * RareMetals
- * SpecMachinery
+#### 0.1.0 - 2014.08.01
+* Initial Release including 30 icons
