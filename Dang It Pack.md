@@ -2,7 +2,7 @@
 Sorry for the bad background, if you know how to change it, let me know.
 
 <table><tr></tr><td>
-![Metal](https://github.com/Olympic1/Icon_Packs_KSP/blob/master/GameData/Olympic1ARPIcons/DangItPack/Textures/SpareParts.png)
+![](https://github.com/Olympic1/Icon_Packs_KSP/blob/master/GameData/Olympic1ARPIcons/DangItPack/Textures/SpareParts.png)
 </td><table>
 ***
 ### Version History
