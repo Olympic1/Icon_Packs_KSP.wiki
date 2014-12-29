@@ -15,11 +15,15 @@ I saw that [KSP Alternate Resource Panel](http://forum.kerbalspaceprogram.com/th
 ### Packs im working on
 * BioMass
 * KSP Interstellar
+* Real Fuels
 
 ### Icon Packs left to do:
 * Asmi's ECLSS Mod
 * BioMass
 * Deadly Reentry
+* DeepFreeze
+* Firespitter
+* Hangar
 * IFI - Kerbal Life Support Mod
 * Ioncross Crew Support
 * Kerbal Mechanics
@@ -27,13 +31,19 @@ I saw that [KSP Alternate Resource Panel](http://forum.kerbalspaceprogram.com/th
 * Kethane
 * KSP Interstellar
 * L-Tech Scientific Industries
+* MechJeb
+* Mission Controller 2
 * Near Future Technologies
 * Orbital Material Science
 * Real Fuels
+* Realism Overhaul
 * Station Science
 * TAC Life Support
+* TestFlight
+* TheWriteStuff
 * Universal Storage
 * Void Industries
+* Water Splitting
 
 ***
 
