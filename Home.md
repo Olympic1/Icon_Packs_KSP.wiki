@@ -8,31 +8,35 @@ I saw that [KSP Alternate Resource Panel](http://forum.kerbalspaceprogram.com/th
 
 ### Completed Packs
 * [[Dang It Pack|Dang It Pack]]
+* [[Deadly Reentry Pack|DR Pack]]
 * [[Extraplanetary Launchpads Pack|EPL Pack]]
+* [[Ioncross Crew Support Pack|ICS Pack]]
+* [[Mission Controller 2|MC Pack]]
 * [[Snacks Pack|Snacks Pack]]
 * [[USI Pack|USI Pack]]
 
+### Integrated packs
+* [[BioMass Pack|BM Pack]]
+
 ### Packs im working on
-* BioMass
-* KSP Interstellar
-* Real Fuels
+* Hangar
+* IFI - Kerbal Life Support Mod
+* MechJeb
+* TestFlight
+* TheWriteStuff
 
 ### Icon Packs left to do:
 * Asmi's ECLSS Mod
-* BioMass
-* Deadly Reentry
 * DeepFreeze
 * Firespitter
 * Hangar
 * IFI - Kerbal Life Support Mod
-* Ioncross Crew Support
 * Kerbal Mechanics
 * Kerbinium Asteroid Mining
 * Kethane
 * KSP Interstellar
 * L-Tech Scientific Industries
 * MechJeb
-* Mission Controller 2
 * Near Future Technologies
 * Orbital Material Science
 * Real Fuels
