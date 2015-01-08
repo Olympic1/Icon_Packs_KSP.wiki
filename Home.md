@@ -11,11 +11,12 @@ I saw that [KSP Alternate Resource Panel](http://forum.kerbalspaceprogram.com/th
 * [[Deadly Reentry Pack|DR Pack]]
 * [[Extraplanetary Launchpads Pack|EPL Pack]]
 * [[Ioncross Crew Support Pack|ICS Pack]]
-* [[Mission Controller 2|MC Pack]]
+* [[Mission Controller 2 Pack|MC Pack]]
 * [[Snacks Pack|Snacks Pack]]
 * [[USI Pack|USI Pack]]
 
 ### Integrated packs
+(Mods that integrated my icons)
 * [[BioMass Pack|BM Pack]]
 
 ### Packs im working on
