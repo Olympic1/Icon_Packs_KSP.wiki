@@ -60,8 +60,18 @@ Sorry for the bad background, if you know how to change it, let me know.
 ![](https://github.com/Olympic1/Icon_Packs_KSP/blob/master/GameData/Olympic1ARPIcons/USIPack/Textures/Recyclables.png)
 ![](https://github.com/Olympic1/Icon_Packs_KSP/blob/master/GameData/Olympic1ARPIcons/USIPack/Textures/StructuralParts.png)
 </td><table>
+
 ***
+
 ### Version History
+#### 0.4.3 - 2015.01.07
+* Changed BioMass icon - I made and integrated new icons for the BioMass mod. 
+* Updated license.
+
+#### 0.4.2 - 2015.01.02
+* Added ATM support.
+* Updated version file.
+
 #### 0.4.1 - 2014.12.22
 * Added 36 icons from KSP Alternate Resource panel into the pack.
 * Removed LEGACY folder because MKS/OKS doesn't support it anymore.
