@@ -1,68 +1,22 @@
-I saw that [KSP Alternate Resource Panel](http://forum.kerbalspaceprogram.com/threads/60227) hasn't updated his icons in a long time, while other mods add new resources. So I thought to completely overhaul the icons for mods that add new resources. If mods have there own icons, maybe change it, if not, make some new ones. Then write MM configs to add it to it's respective RESOURCE_DEFENITION (also to have less empty folders). If the modders want to add the icons and configs to there mods, they may if they credit me, otherwise the icons stay in my Icon Pack.
+#### Making your own icons
+**Specifications:**
+* The KSP ARP Icons provided are all 32x16 png images, and are displayed in a fixed Unity label in the panel. This is the size you should aim at.
+* The background color should be transparent, makes it easier to plug in if panels change etc.
+* The name of the icon should be `ResourceName`.png , where `ResourceName` is the name of the resource as defined in its config files.
 
-![](http://i59.tinypic.com/34yxpiv.png)
+**Advice:**
+* I highly recommend using contrast and limited colors (per image) for items this size. In my images you will see that most of them have one draw color - White, and then a resource color (which is typically contrasting to the draw color) which may have some subtle variations. by doing this it makes the two parts stand out.
+* If you are drawing lines you need to make sure they are at least a full pixel wide in the final image or they will fade out in the small size.
+* In this instance there will be other small icons all about each one, and best look always comes through consistency. In that case if you have to do lots of icons try and keep it "easy/simple" for yourself by not being too complex in each image.
+* Always remember that what you are working on is a really small image (when its output). If you spend time on a lot of detail it will be washed out by the time it gets downsized and displayed.
 
-**If you want to help me with creating icons, the please inform on [[this page|Making Icons]]**
+**Template File:**
 
-***
+I created all of my icons using Inkscape so I could draw using vectors and layers and then export the flat png afterwards. But you should be able to make these with any graphic program, just remember 32x16 pixel png, and a transparent background.
 
-### Completed Packs
-* [[Dang It Pack|Dang It Pack]]
-* [[Deadly Reentry Pack|DR Pack]]
-* [[Extraplanetary Launchpads Pack|EPL Pack]]
-* [[Ioncross Crew Support Pack|ICS Pack]]
-* [[Mission Controller 2 Pack|MC Pack]]
-* [[Snacks Pack|Snacks Pack]]
-* [[USI Pack|USI Pack]]
+Without further preamble her is the [Resource Icon Template (.svg)](ResourceTemplate.svg)
 
-### Integrated packs
-(Mods that integrated my icons)
-* [[BioMass Pack|BM Pack]]
+Below is a picture of what I see in Inkscape when I open this file, and the export dialog for this icon. The Background layer is simply a box of the color of the panel in the ARP, if you hide it you can see the document size instead which is that 32x16 px size. Each layer contains a shape that TriggerAu used for a bunch of icons to give you an idea of how they got layed out.
 
-### Packs im working on
-* Hangar
-* IFI - Kerbal Life Support Mod
-* MechJeb
-* TestFlight
-* TheWriteStuff
-
-### Icon Packs left to do:
-* Asmi's ECLSS Mod
-* DeepFreeze
-* Firespitter
-* Hangar
-* IFI - Kerbal Life Support Mod
-* Kerbal Mechanics
-* Kerbinium Asteroid Mining
-* Kethane
-* KSP Interstellar
-* L-Tech Scientific Industries
-* MechJeb
-* Near Future Technologies
-* Orbital Material Science
-* Real Fuels
-* Realism Overhaul
-* Station Science
-* TAC Life Support
-* TestFlight
-* TheWriteStuff
-* Universal Storage
-* Void Industries
-* Water Splitting
-
-***
-
-### License
-This work is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License, which means:
-
-* You are free to share, copy and redistribute my work "as-is".
-* You may adapt, remix, transform, and build upon the material.
-
-**Under the following terms:**
-* You may not use the material for any commercial purposes.
-* You must use the same license as the original work.
-* You must credit the following people when publishing your derivatives in the download and forum posts:
-	* TriggerAu (Alternate Resource Panel and icons)
-	* Olympic1 (Icon Packs)
-
-See http://creativecommons.org/licenses/by-nc-sa/4.0/legalcode for full details.
+![](https://sites.google.com/site/kspalternateresourcepanel/_/rsrc/1386230661286/icons/Inkscape.PNG)
+![](https://sites.google.com/site/kspalternateresourcepanel/_/rsrc/1386230766772/icons/InkscapeExport.PNG)
