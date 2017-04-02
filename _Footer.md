@@ -1,1 +1,0 @@
-Go back to the [[Home Page|Home]] or go to the [Forum Thread](http://forum.kerbalspaceprogram.com/index.php?/topic/92866-icons/)
